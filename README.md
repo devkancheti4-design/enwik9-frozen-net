@@ -11,8 +11,8 @@ decoding the rest. **The model's weights are not counted.** This is not a Hutter
 | Part | Size |
 |---|---|
 | Pages, coded | 69.44 MB (0.5555 bits per byte, 6.94%) |
-| Maps (titles, link lists, page index) | ~7.3 MB |
-| **Total, weights not counted** | **~76.7 MB (7.7%)** |
+| Maps (titles 1.40, link lists 3.96, page lengths 0.48; file on disk) | 5.84 MB |
+| **Total, weights not counted** | **75.28 MB (7.53%)** |
 | Memory-corrected (the model does ~3% better on text it likely saw) | ~7.2% for pages |
 | Same model, no structure rules, same setup | ~7.5% |
 
@@ -22,7 +22,7 @@ Forecast for other model sizes (fitted scaling law, pages only): 0.5B 97.5 MB, 1
 
 | Who | Model | Setup | enwik9 |
 |---|---|---|---|
-| **This work** | Qwen2.5-7B + exact rules | whole pages, per-page access | **6.94%** pages, 7.7% with maps |
+| **This work** | Qwen2.5-7B + exact rules | whole pages, per-page access | **6.94%** pages, 7.53% with maps |
 | Test-Time Steering (EMNLP 2025) | Llama3-8B | chunked | 8.04% |
 | DeepMind, *Language Modeling Is Compression* | Chinchilla 70B | 2,048-byte chunks | 8.3% |
 | *Revisiting Data Compression with LMs* (2026) | Llama-3.2-1B | 2,048 tokens | 8.5% |
@@ -49,6 +49,9 @@ Part of the gap is setup (whole pages, longer context, newer model), not only th
 | cmix v21 | context mixing + LSTM | 108,244,767 B |
 | This work, if the 7B weights (~15 GB) were counted | | not competitive |
 
+## External benchmark and byte accounting
+HotpotQA dev: 18 of 7,405 questions in scope; reasoner 73.3% precision (86.7% with gold aliases) vs RAG 58.3%. Exact bytes per stack. See `external-benchmark/`.
+
 ## Raw-text loop (no net)
 The same loop run on the raw 1 GB text with a small context-mixing coder: 237.64 MB, decode-checked on all 946 blocks. See `raw-loop/`.
 
@@ -57,7 +60,8 @@ We found no other entry that decodes one page without decoding the rest.
 
 ## Caveats
 - Weights not counted; Qwen was very likely trained on Wikipedia (measured effect ~3% at 7B, ~6% at 14B).
-- The 7.3 MB of maps is carried over from an earlier measurement, not re-measured.
+- Correction (2026-12-21): the maps were re-measured from the file on disk, 5,837,038 bytes. Earlier versions of this README and our posts said ~7.3 MB, which was wrong.
+- The 69.44 MB of pages is a measured code length; the stream has not been written to one file.
 - Round trips verified byte-exact on sampled pages, not on the full file.
 
 Sources: arxiv.org/abs/2309.10668 (DeepMind); arxiv.org/abs/2601.02875 (Revisiting); mattmahoney.net/dc/text.html (LTCB);

@@ -1,0 +1,31 @@
+{
+ "A_reasoner_plus_map_only (no net called at query time)": {
+  "map76 file on disk (titles 1.404 + relations 3.956 + page lengths 0.476, zstd)": 5837038,
+  "reader programs (stored, xz)": 292,
+  "reasoner code upper bound (all source files it uses, each xz)": 15400,
+  "answers": "titles, links/relations (hidden link, inference, path), page lengths; NOT years in prose, NOT headers",
+  "TOTAL_bytes": 5852730
+ },
+ "A_looped_maps (measured code lengths, not a written file)": {
+  "titles 1.404 + relations 2.755 + lengths 0.348 MB": 4507000,
+  "TOTAL_bytes": 4507000
+ },
+ "B_full_stack (pages decoded by the net)": {
+  "page stream, measured code length (text 62.97 + header rules 2.40 + links 2.34 + header net 1.31 + templates 0.32 + template table 0.09 MB)": 69430000,
+  "map76": 5837038,
+  "reasoner + programs": 15692,
+  "Qwen2.5-7B weights, bf16 (7.62e9 params x 2 B), not counted in the 6.94% figure": 15230000000,
+  "answers": "everything in A + any page text (years in prose, headers, HotpotQA comparisons)",
+  "TOTAL_bytes": 15305282730
+ },
+ "C_RAG_baseline": {
+  "BM25 index enwik9_fts.db": 1336299520,
+  "Qwen2.5-7B-Instruct 4-bit MLX weights": 4295887610,
+  "TOTAL_bytes": 5632187130
+ },
+ "D_no_net_raw_loop": {
+  "page text, coded by the loop (written, decode-checked)": 237638821,
+  "map76": 5837038,
+  "TOTAL_bytes": 243475859
+ }
+}

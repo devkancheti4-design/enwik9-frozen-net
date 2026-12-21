@@ -1,0 +1,361 @@
+{
+ "stats": {
+  "total": 7405,
+  "routed": 312,
+  "paired": 227,
+  "in_scope": 18
+ },
+ "score": {
+  "right": 11,
+  "wrong": 4,
+  "dont_know": 3,
+  "precision": 0.7333333333333333,
+  "coverage": 0.8333333333333334
+ },
+ "by_reader": {
+  "K1": {
+   "right": 6,
+   "wrong": 3,
+   "dont_know": 1,
+   "precision": 0.6666666666666666,
+   "coverage": 0.9
+  },
+  "K1K2": {
+   "right": 2,
+   "wrong": 0,
+   "dont_know": 0,
+   "precision": 1.0,
+   "coverage": 1.0
+  },
+  "K2": {
+   "right": 2,
+   "wrong": 0,
+   "dont_know": 0,
+   "precision": 1.0,
+   "coverage": 1.0
+  },
+  "K3": {
+   "right": 0,
+   "wrong": 0,
+   "dont_know": 1,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "K4": {
+   "right": 1,
+   "wrong": 1,
+   "dont_know": 1,
+   "precision": 0.5,
+   "coverage": 0.6666666666666666
+  }
+ },
+ "rows": [
+  {
+   "id": "5a7e22ed5542995ed0d166a7",
+   "q": "What writer is older, Bernard Malamud or Lois McMaster Bujold?",
+   "gold": "Bernard Malamud",
+   "x": "Bernard Malamud",
+   "y": "Lois McMaster Bujold",
+   "kx": 194711,
+   "ky": 14800,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1914,
+    1949
+   ],
+   "pick": "Bernard Malamud",
+   "ms": 0.777707900851965
+  },
+  {
+   "id": "5a8c49655542995e66a47598",
+   "q": "Which college was founded first, Williams College or University of Southern California?",
+   "gold": "Williams College",
+   "x": "Williams College",
+   "y": "University of Southern California",
+   "kx": 27174,
+   "ky": 25635,
+   "reader": "K4",
+   "op": "ARGMIN",
+   "vals": [
+    1962,
+    1880
+   ],
+   "pick": "University of Southern California",
+   "ms": 2.5067910319194198
+  },
+  {
+   "id": "5a747a9a55429929fddd8444",
+   "q": "Which composer lived longer, Maurice Ravel or Paul Hindemith?",
+   "gold": "Paul Hindemith",
+   "x": "Maurice Ravel",
+   "y": "Paul Hindemith",
+   "kx": 38303,
+   "ky": 63529,
+   "reader": "K1K2",
+   "op": "LIFE",
+   "vals": [
+    62,
+    68
+   ],
+   "pick": "Paul Hindemith",
+   "ms": 2.745124977082014
+  },
+  {
+   "id": "5a728f745542991f9a20c4e6",
+   "q": "Which magazine was founded first, Diva or Elle?",
+   "gold": "Elle",
+   "x": "Diva",
+   "y": "Elle",
+   "kx": 76610,
+   "ky": 68562,
+   "reader": "K4",
+   "op": "ARGMIN",
+   "vals": [
+    null,
+    null
+   ],
+   "pick": null,
+   "ms": 0.4057500045746565
+  },
+  {
+   "id": "5ae0d7bf5542990adbacf67b",
+   "q": "Which Walt Disney film was released earlier, The Rescuers or The Muppets?",
+   "gold": "The Muppets",
+   "x": "The Rescuers",
+   "y": "The Muppets",
+   "kx": 159186,
+   "ky": 16119,
+   "reader": "K3",
+   "op": "ARGMIN",
+   "vals": [
+    null,
+    null
+   ],
+   "pick": null,
+   "ms": 1.647208002395928
+  },
+  {
+   "id": "5a721e0e55429971e9dc928d",
+   "q": "which university was founded first Duke University or Tufts University?",
+   "gold": "Duke University",
+   "x": "Duke University",
+   "y": "Tufts University",
+   "kx": 42129,
+   "ky": 65506,
+   "reader": "K4",
+   "op": "ARGMIN",
+   "vals": [
+    1924,
+    1954
+   ],
+   "pick": "Duke University",
+   "ms": 2.506249933503568
+  },
+  {
+   "id": "5a7d2b535542995f4f402224",
+   "q": "Which school is older, Dartmouth College or Cornell University?",
+   "gold": "Dartmouth College",
+   "x": "Dartmouth College",
+   "y": "Cornell University",
+   "kx": 6603,
+   "ky": 4916,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1769,
+    1865
+   ],
+   "pick": "Dartmouth College",
+   "ms": 3.120458102785051
+  },
+  {
+   "id": "5a7744e45542993569682d37",
+   "q": "Who was born first, Juan Rulfo or John le Carr\u00e9?",
+   "gold": "Juan Rulfo",
+   "x": "Juan Rulfo",
+   "y": "John le Carr\u00e9",
+   "kx": 194008,
+   "ky": 144485,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1917,
+    1931
+   ],
+   "pick": "Juan Rulfo",
+   "ms": 0.8322909707203507
+  },
+  {
+   "id": "5a714bb35542994082a3e78f",
+   "q": "Which composer was born later, Gaetano Donizetti or William Walton?",
+   "gold": "William Turner Walton",
+   "x": "Gaetano Donizetti",
+   "y": "William Walton",
+   "kx": 30444,
+   "ky": 73765,
+   "reader": "K1",
+   "op": "ARGMAX",
+   "vals": [
+    1797,
+    1902
+   ],
+   "pick": "William Walton",
+   "ms": 1.2864579912275076
+  },
+  {
+   "id": "5a79f04d5542996c55b2dca7",
+   "q": "Which long-established US university is older: University of California, Berkeley or Syracuse University?",
+   "gold": "University of California, Berkeley",
+   "x": "Berkeley",
+   "y": "Syracuse University",
+   "kx": 2794,
+   "ky": 23508,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    null,
+    2004
+   ],
+   "pick": null,
+   "ms": 2.059540944173932
+  },
+  {
+   "id": "5a74a26a55429979e28829d6",
+   "q": "Which composer was born earlier, Paul Hindemith or B\u00e9la Bart\u00f3k?",
+   "gold": "B\u00e9la Viktor J\u00e1nos Bart\u00f3k",
+   "x": "Paul Hindemith",
+   "y": "B\u00e9la Bart\u00f3k",
+   "kx": 63529,
+   "ky": 3455,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1895,
+    1881
+   ],
+   "pick": "B\u00e9la Bart\u00f3k",
+   "ms": 0.9221250656992197
+  },
+  {
+   "id": "5a7d003b55429907fabef0a1",
+   "q": "Who was born first, Vladimir Nabokov or Harper Lee?",
+   "gold": "Vladimir Vladimirovich Nabokov",
+   "x": "Vladimir Nabokov",
+   "y": "Harper Lee",
+   "kx": 26003,
+   "ky": 154769,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1977,
+    1926
+   ],
+   "pick": "Harper Lee",
+   "ms": 1.6144589753821492
+  },
+  {
+   "id": "5a73551e5542991f29ee2d84",
+   "q": "Who was born first, Lawrence Ferlinghetti or Luigi Pirandello?",
+   "gold": "Luigi Pirandello",
+   "x": "Lawrence Ferlinghetti",
+   "y": "Luigi Pirandello",
+   "kx": 173132,
+   "ky": 14781,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1919,
+    1867
+   ],
+   "pick": "Luigi Pirandello",
+   "ms": 1.7336671007797122
+  },
+  {
+   "id": "5a776bd155429966f1a36d3b",
+   "q": "Who was born first, Maurice Ravel or William Walton?",
+   "gold": "Maurice Ravel",
+   "x": "Maurice Ravel",
+   "y": "William Walton",
+   "kx": 38303,
+   "ky": 73765,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1875,
+    1902
+   ],
+   "pick": "Maurice Ravel",
+   "ms": 0.0014170072972774506
+  },
+  {
+   "id": "5a7c634c55429907fabeef79",
+   "q": "Which writer died later, Agatha Christie or Clement Greenberg?",
+   "gold": "Clement Greenberg",
+   "x": "Agatha Christie",
+   "y": "Clement Greenberg",
+   "kx": 514,
+   "ky": 147916,
+   "reader": "K2",
+   "op": "ARGMAX",
+   "vals": [
+    1976,
+    1994
+   ],
+   "pick": "Clement Greenberg",
+   "ms": 1.2854170054197311
+  },
+  {
+   "id": "5a7aa9425542992d025e66e4",
+   "q": "Who passed away first Robert Graves or Dino Buzzati ?",
+   "gold": "Dino Buzzati-Traverso",
+   "x": "Robert Graves",
+   "y": "Dino Buzzati",
+   "kx": 31553,
+   "ky": 64253,
+   "reader": "K2",
+   "op": "ARGMIN",
+   "vals": [
+    1985,
+    1972
+   ],
+   "pick": "Dino Buzzati",
+   "ms": 1.2449580244719982
+  },
+  {
+   "id": "5a72aec45542994cef4bc3d7",
+   "q": "Which author lived longer, Nelson Algren or Nathanael West?",
+   "gold": "Nelson Algren",
+   "x": "Nelson Algren",
+   "y": "Nathanael West",
+   "kx": 145567,
+   "ky": 243306,
+   "reader": "K1K2",
+   "op": "LIFE",
+   "vals": [
+    72,
+    37
+   ],
+   "pick": "Nelson Algren",
+   "ms": 1.5506250783801079
+  },
+  {
+   "id": "5a73630655429901807db020",
+   "q": "Who was born first, Antonin Artaud or  Elizabeth Taylor?",
+   "gold": "Antonin Artaud",
+   "x": "Antonin Artaud",
+   "y": "Elizabeth Taylor",
+   "kx": 168809,
+   "ky": 34095,
+   "reader": "K1",
+   "op": "ARGMIN",
+   "vals": [
+    1896,
+    1932
+   ],
+   "pick": "Antonin Artaud",
+   "ms": 1.7561250133439898
+  }
+ ],
+ "sec": 0.02814197540283203
+}

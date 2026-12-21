@@ -1,0 +1,17 @@
+{
+ "stats": {
+  "total": 7405,
+  "routed": 312,
+  "paired": 227,
+  "in_scope": 18
+ },
+ "score": {
+  "right": 7,
+  "wrong": 5,
+  "dont_know": 6,
+  "precision": 0.5833333333333334,
+  "coverage": 0.6666666666666666
+ },
+ "median_s": 1.2686548233032227,
+ "p95_s": 2.8586509227752686
+}

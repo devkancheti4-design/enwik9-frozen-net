@@ -1,9 +1,11 @@
 # Self-compression loop and RAG comparison (2026-12-21)
 
-The setup is not a Hutter Prize or LTCB entry, because the net's weights are not counted. enwik9 is held as about 76.7 MB:
+The setup is not a Hutter Prize or LTCB entry, because the net's weights are not counted. enwik9 is held as 75.28 MB:
 
 - 69.44 MB of pages, predicted by a frozen Qwen2.5-7B with exact rules.
-- A 7.3 MB map of titles, page relations, page lengths and headers.
+- A 5.84 MB map of titles, page relations and page lengths (headers are inside the 69.44 MB, as exact rules).
+
+(Corrected 2026-12-21: earlier versions said a 7.3 MB map and 76.7 MB in total.)
 
 A small reasoner answers questions from the map without decoding pages.
 
@@ -19,7 +21,7 @@ Sizes are exact adaptive code lengths (KT / Dirichlet-1/2, closed form). No arit
 | Page lengths | zstd-22 0.476 MB | 0.382 MB | **0.348 MB** | 2, converged | – |
 | Headers (242,413) | xz -9e 3.044 MB (exact rules 2.40 MB) | 1.807 MB | **1.711 MB** | 6, converged | All headers rebuild byte-exact (with XML escaping of titles) |
 
-Effect on the whole file: about **76.7 MB → 74.7 MB**.
+Effect on the whole file: **75.28 MB → 73.26 MB** (relations −1.20, page lengths −0.13, headers −0.69).
 Round-by-round logs are in `results/selfloop_log.txt` and `results/headers_log.txt`.
 
 ## 2. Reasoner vs a standard RAG on 499 sealed questions
@@ -29,7 +31,7 @@ The RAG is BM25 (sqlite FTS5) over all enwik9 article prose, cleaned the same wa
 
 | | Right/wrong/don't know | Precision | Coverage | Data held |
 |---|---|---|---|---|
-| Reasoner | 393/39/67 | 91.0% | 86.6% | 76 MB |
+| Reasoner | 393/39/67 | 91.0% | 86.6% | 75 MB |
 | RAG | 365/31/103 | 92.2% | 79.4% | 1,336 MB |
 
 Per-question RAG answers are in `results/rag_answers.jsonl`; per-kind reasoner results are in `results/reasoner_z.json`.
@@ -58,7 +60,7 @@ The page-length loop was exploratory: no prediction was written first.
 AIXI predicts by weighing all programs by their length and acts to maximise reward.
 
 The setup here has both halves, for one file:
-- **Prediction:** the 76 MB model of enwik9.
+- **Prediction:** the 75 MB model of enwik9.
 - **A goal-directed action loop:** the reasoner edits its own coding to be smaller while staying exact (reward = bits saved), and it converges.
 
 It is not AIXI:
