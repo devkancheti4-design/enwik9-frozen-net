@@ -1,0 +1,11 @@
+sample 21.1 MB; round 0 (order 0 only): 13.275 MB  5.033 bpc  (0 s)
+round 1: best = 3 -> 6.700 MB  2.540 bpc  saves 49.53%  (6 s)
+round 2: best = m -> 5.865 MB  2.224 bpc  saves 12.46%  (8 s)
+round 3: best = w -> 5.482 MB  2.078 bpc  saves 6.53%  (10 s)
+round 4: best = a -> 5.268 MB  1.997 bpc  saves 3.90%  (11 s)
+round 5: best = x -> 5.168 MB  1.960 bpc  saves 1.89%  (12 s)
+round 6: best = 4 -> 5.151 MB  1.953 bpc  saves 0.33%  (13 s)
+round 7: best = W -> 5.155 MB  1.954 bpc  saves -0.07%  (13 s)
+converged
+full enwik9 coded: 237.639 MB  1.9011 bpc  (66 s)
+decode check: 0 bad blocks of 946  (98 s); parts on disk 237.639 MB

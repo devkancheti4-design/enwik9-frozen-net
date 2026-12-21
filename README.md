@@ -49,6 +49,9 @@ Part of the gap is setup (whole pages, longer context, newer model), not only th
 | cmix v21 | context mixing + LSTM | 108,244,767 B |
 | This work, if the 7B weights (~15 GB) were counted | | not competitive |
 
+## Raw-text loop (no net)
+The same loop run on the raw 1 GB text with a small context-mixing coder: 237.64 MB, decode-checked on all 946 blocks. See `raw-loop/`.
+
 ## Random access
 We found no other entry that decodes one page without decoding the rest.
 
