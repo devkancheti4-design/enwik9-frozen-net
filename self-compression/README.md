@@ -7,7 +7,7 @@ The setup is not a Hutter Prize or LTCB entry, because the net's weights are not
 
 (Corrected 2026-12-21: earlier versions said a 7.3 MB map and 76.7 MB in total.)
 
-A small reasoner answers questions from the map without decoding pages.
+A small reasoner answers structural questions (titles, links, relations, page lengths) from the map without decoding pages. Questions about page prose need the page text.
 
 ## 1. The reasoner compresses its own map (self-compression loop)
 
@@ -28,6 +28,7 @@ Round-by-round logs are in `results/selfloop_log.txt` and `results/headers_log.t
 
 The questions cover five kinds the reasoner was never built for (album, book, law, video-game and music years), with the truth taken from held-out categories.
 The RAG is BM25 (sqlite FTS5) over all enwik9 article prose, cleaned the same way, with Qwen2.5-7B-Instruct (4-bit) reading the top 4 passages.
+These answers come from page prose, so the reasoner reads page text here: in this test from a byte-identical stand-in for the decoder, not from a live decode. See the scope note in the top README.
 
 | | Right/wrong/don't know | Precision | Coverage | Data held |
 |---|---|---|---|---|

@@ -49,8 +49,16 @@ Part of the gap is setup (whole pages, longer context, newer model), not only th
 | cmix v21 | context mixing + LSTM | 108,244,767 B |
 | This work, if the 7B weights (~15 GB) were counted | | not competitive |
 
+## Scope of the question-answering claim
+- **Claimed:** questions about the structure of enwik9 answered from the 5.85 MB map without the net: titles, links between
+  pages, relations derived from links, page lengths. These were checked against enwik9 for every page.
+- **Not claimed:** general question answering. Questions whose answer sits in page prose (years, places) need the page text,
+  so the full stack (75.28 MB + net weights). They were tested on our own 499 sealed questions, on HotpotQA dev (18 of 7,405
+  questions in scope) and on 2WikiMultiHopQA dev (0 of 12,576 in scope: only 62 of 3,180 names have an enwik9 page).
+  enwik9 (first 1 GB of a 2006 dump) covers too few of the entities in public QA sets to test prose QA at scale.
+
 ## External benchmark and byte accounting
-HotpotQA dev: 18 of 7,405 questions in scope; reasoner 73.3% precision (86.7% with gold aliases) vs RAG 58.3%. Exact bytes per stack. See `external-benchmark/`.
+HotpotQA dev: 18 of 7,405 questions in scope; reasoner 73.3% precision (86.7% with gold aliases) vs RAG 58.3%. 2WikiMultiHopQA dev: 0 in scope. Exact bytes per stack. See `external-benchmark/`.
 
 ## Raw-text loop (no net)
 The same loop run on the raw 1 GB text with a small context-mixing coder: 237.64 MB, decode-checked on all 946 blocks. See `raw-loop/`.

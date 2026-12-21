@@ -31,6 +31,19 @@ RAG latency: median 1.27 s, p95 2.86 s per question on an Apple-silicon laptop.
 
 Per-question rows are in `results/reasoner.json` and `results/rag.json`.
 
+## 2WikiMultiHopQA dev (12,576 questions)
+Same harness and rules, with one more filter fixed before download: dataset type "comparison" only.
+
+| Step | Questions |
+|---|---|
+| Comparison type | 3,040 |
+| Year-comparison pattern | 1,764 |
+| "X or Y?" form | 1,590 |
+| Both pages in enwik9 | **0** (only 62 of 3,180 names have an enwik9 page) |
+
+Nothing was in scope, so nothing was answered. 2Wiki is built from obscure Wikidata entities that the 2006 dump lacks.
+Our prediction (at least 200 in scope) missed. See the scope note in the top README.
+
 ## Byte accounting (`results/accounting.json`)
 
 | Stack | Answers | Bytes |
