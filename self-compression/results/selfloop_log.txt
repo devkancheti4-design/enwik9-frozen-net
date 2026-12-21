@@ -1,0 +1,15 @@
+zstd-22 3.956 MB   no reasoner (enumerative) 3.882 MB
+round 0: cap 50, no evidence -> 3.115 MB  (8,877,864 candidates, recall 32.0%, 7s)
+round 1: best = cap 100    -> 2.999 MB  saves 3.74%
+round 2: best = co         -> 2.930 MB  saves 2.30%
+round 3: best = cap 200    -> 2.877 MB  saves 1.83%
+round 4: best = inK        -> 2.842 MB  saves 1.19%
+round 5: best = rev        -> 2.811 MB  saves 1.11%
+round 6: best = indegO     -> 2.778 MB  saves 1.17%
+round 7: best = cntctx     -> 2.767 MB  saves 0.38%
+round 8: best = outO       -> 2.758 MB  saves 0.34%
+round 9: best = mindeg     -> 2.755 MB  saves 0.11%
+round 10: best = dist       -> 2.786 MB  saves -1.12%
+converged
+final {"cap": 200, "feats": ["co", "inK", "rev", "indegO", "cntctx", "outO", "mindeg"], "bytes": 2.7547417242281718, "member": 0.5160855114222594, "ids": 2.1501605719058015, "counts": 0.0884956409001109}
+decode check, first 20,000 pages from prefix only: 0 mismatches   (129s)

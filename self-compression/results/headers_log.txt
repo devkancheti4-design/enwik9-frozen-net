@@ -1,0 +1,12 @@
+242413 headers; rebuild from fields + map title: 436 mismatches
+columns 22.94 MB raw; zstd-22 3.209 MB; xz -9e 3.044 MB
+streams built (54s)
+round 0 (no evidence): 1.807 MB  pid 0.032  contrib 0.273  age 0.764  rev 0.336  new names 0.402
+round 1: best = rev | dt_near     -> 1.773 MB  saves 1.85%
+round 2: best = age | c_last_age  -> 1.744 MB  saves 1.65%
+round 3: best = rev | own_age     -> 1.725 MB  saves 1.10%
+round 4: best = age | plen        -> 1.716 MB  saves 0.53%
+round 5: best = contrib | prev_rank   -> 1.711 MB  saves 0.27%
+round 6: best = contrib | plen        -> 1.710 MB  saves 0.08%
+converged
+final {"MB": 1.7112211457926494, "chosen": {"pid": [], "contrib": ["prev_rank"], "age": ["c_last_age", "plen"], "rev": ["dt_near", "own_age"]}, "fields": {"pid": 0.03177836313621639, "contrib": 0.26865654036866665, "age": 0.7257752911904577, "rev": 0.28312987677622087}, "new_names": 0.40187307432108793} (55s)

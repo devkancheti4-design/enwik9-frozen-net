@@ -1,0 +1,47 @@
+{
+ "Z1 album year": {
+  "right_wrong_dontknow": [
+   92,
+   6,
+   2
+  ],
+  "precision": 0.9387755102040817,
+  "test": 100
+ },
+ "Z2 book year": {
+  "right_wrong_dontknow": [
+   75,
+   7,
+   18
+  ],
+  "precision": 0.9146341463414634,
+  "test": 100
+ },
+ "Z3 year in law": {
+  "right_wrong_dontknow": [
+   75,
+   9,
+   16
+  ],
+  "precision": 0.8928571428571429,
+  "test": 100
+ },
+ "Z4 video game year": {
+  "right_wrong_dontknow": [
+   56,
+   17,
+   27
+  ],
+  "precision": 0.7671232876712328,
+  "test": 100
+ },
+ "Z5 year in music": {
+  "right_wrong_dontknow": [
+   95,
+   0,
+   4
+  ],
+  "precision": 1.0,
+  "test": 99
+ }
+}
